@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Weighing live sheep using computer vision techniques and regression machine learning"
+abstract: "This research arose from the need to aggregate computer vision technology and machine learning in sheep weight control and facilitate the weighing process of animals in farms. The experiment was conducted to collect the images of the animals and their weights, and later, the annotations of the images were made, generating a mask image dataset. We selected the attribute extraction algorithms that extracted shape, size, and angles with k-curvature. With these extracted data, we used the stratified five-fold cross-validation. Also, we used eight machine learning techniques aimed at regression, and the result obtained when compared to the metric Adjusted R2 was the technique called Random Forest Regressor to obtain Adjusted R2 0.687 (±0.09) and MAE of 3.099 (±1.52) kilograms. By performing the ANOVA test to check if it is statistically relevant using the Adjusted R2 measure, we got a p-value of 0.00000807 (8.07e−06). The contribution of the work is sheep weight prediction in a non-invasive way using images. Therefore, the results achieved make it possible to measure the animal's weight with an MAE of 3.099 kg."
+authors:
+  - family-names: "Sant'Ana"
+    given-names: "Diego André"
+  - family-names: "Pache"
+    given-names: "Marcio Carneiro Brito"
+  - family-names: "Martins"
+    given-names: "José"
+  - family-names: "Soares"
+    given-names: "Wellington Pereira"
+  - family-names: "Melo"
+    given-names: "Sebastião Lucas Neves de"
+  - family-names: "Garcia"
+    given-names: "Vanir"
+  - family-names: "Weber"
+    given-names: "Vanessa Aparecida de Moares"
+  - family-names: "Heimbach"
+    given-names: "Natália da Silva"
+  - family-names: "Mateus"
+    given-names: "Rodrigo Gonçalves"
+  - family-names: "Pistori"
+    given-names: "Hemerson"
+journal: "Machine Learning with Applications"
+volume: 5
+issue: 
+year: 2021
+article-number: "100076"
+issn: "2666-8270"
+doi: "10.1016/j.mlwa.2021.100076"
+url: "https://www.sciencedirect.com/science/article/pii/S2666827021000384"
+keywords:
+  - "Weight prediction"
+  - "Mass estimation"
+  - "Top-view body area"
+  - "Body size measurements"
+  - "Image processing"
+license: MIT
