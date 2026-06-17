@@ -267,7 +267,7 @@ Este projeto é parte de pesquisa acadêmica. Para uso comercial ou reprodução
 
 ## 👥 Autores
 
-- **Diego André Sant'Ana**
+ - **Diego André Sant'Ana**
 - **Marcio Carneiro Brito Pache**
 - **José Martins**
 - **Wellington Pereira Soares**
@@ -279,6 +279,9 @@ Este projeto é parte de pesquisa acadêmica. Para uso comercial ou reprodução
 - **Hemerson Pistori**
 
 **Publicado em**: *Machine Learning with Applications*, Volume 5, 2021, Elsevier.
+=======
+- **Diego Sant'Ana** e colaboradores
+- Publicado em revista científica especializada
 
 ---
 
