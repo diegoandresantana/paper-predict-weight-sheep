@@ -69,31 +69,53 @@ Cinco técnicas complementares de extração de features:
 
 ### 3. Modelos de Machine Learning
 
-Oito algoritmos de regressão foram avaliados:
+Oito algoritmos de regressão foram avaliados com validação cruzada estratificada 5-fold:
 
-1. **XGBoost Regressor** ⭐ (Melhor desempenho)
-2. Gradient Boosting Regression
-3. LightGBM
-4. Random Forest Regressor
+1. **Random Forest Regressor** ⭐ (Melhor desempenho publicado: R² Ajustado = 0.687)
+2. XGBoost Regressor
+3. Gradient Boosting Regression
+4. LightGBM
 5. Support Vector Regression (SVR)
 6. Linear Regression
 7. K-Neighbors Regressor (KNN)
-8. MLP Regressor (Rede Neural)
+8. MLP Regressor (Rede Neural Artificial)
 
 ---
 
 ## 📈 Resultados Principais
 
-### Métricas de Desempenho (XGBoost - Melhor Modelo)
+### Métricas de Desempenho (Random Forest - Melhor Modelo Publicado)
+
+Conforme publicado no artigo, o modelo **Random Forest Regressor** apresentou os melhores resultados estatísticos:
 
 | Métrica | Valor |
 |---------|-------|
-| **R² (Coeficiente de Determinação)** | ~0.992 |
-| **RMSE** | Baixo erro quadrático médio |
-| **MAPE** | Erro percentual absoluto médio reduzido |
-| **Validação** | 5-Fold Cross-Validation |
+| **R² Ajustado (Adjusted R²)** | 0.687 (±0.09) |
+| **MAE (Mean Absolute Error)** | 3.099 kg (±1.52) |
+| **p-value (ANOVA)** | 8.07×10⁻⁶ |
+| **Validação** | 5-Fold Cross-Validation (Stratified) |
 
-Os resultados demonstram que o **XGBoost** superou todos os demais algoritmos, alcançando excelente correlação entre peso predito e peso real.
+### Comparação dos 8 Algoritmos Testados
+
+O estudo comparou oito técnicas de regressão, sendo que o **Random Forest** obteve o melhor equilíbrio entre precisão e robustez estatística:
+
+1. **Random Forest Regressor** ⭐ (Melhor R² Ajustado: 0.687)
+2. XGBoost Regressor
+3. Gradient Boosting Regression
+4. LightGBM
+5. Support Vector Regression (SVR)
+6. Linear Regression
+7. K-Neighbors Regressor (KNN)
+8. MLP Regressor (Rede Neural)
+
+### Interpretação dos Resultados
+
+- **MAE de 3.099 kg**: Significa que, em média, a previsão do peso difere do peso real em aproximadamente **3.1 kg**
+- **R² Ajustado de 0.687**: O modelo explica cerca de **68.7%** da variância do peso das ovelhas
+- **p-value < 0.001**: Resultado estatisticamente significativo (teste ANOVA)
+- **Aplicabilidade prática**: Método não invasivo viável para uso em fazendas
+
+Os gráficos na pasta `fold/` mostram visualmente a dispersão entre peso predito e peso real para cada modelo.
 
 ### Visualizações Geradas
 
@@ -185,27 +207,36 @@ paper-predict-weight-sheep/
 ```bibtex
 @article{santana2021weighing,
   title={Weighing live sheep using computer vision techniques and regression machine learning},
-  author={Santana, Diego and others},
-  journal={Computers and Electronics in Agriculture},
+  author={Sant'Ana, Diego Andr{\'e} and Pache, Marcio Carneiro Brito and Martins, Jos{\'e} and Soares, Wellington Pereira and de Melo, Sebasti{\~a}o Lucas Neves and Garcia, Vanir and Weber, Vanessa Aparecida de Moares and Heimbach, Nat{\'a}lia da Silva and Mateus, Rodrigo Gon{\c{c}}alves and Pistori, Hemerson},
+  journal={Machine Learning with Applications},
+  volume={5},
+  pages={100076},
   year={2021},
-  publisher={Elsevier}
+  publisher={Elsevier},
+  issn={2666-8270},
+  doi={10.1016/j.mlwa.2021.100076},
+  url={https://www.sciencedirect.com/science/article/pii/S2666827021000384},
+  abstract={This research arose from the need to aggregate computer vision technology and machine learning in sheep weight control and facilitate the weighing process of animals in farms. The experiment was conducted to collect the images of the animals and their weights, and later, the annotations of the images were made, generating a mask image dataset. We selected the attribute extraction algorithms that extracted shape, size, and angles with k-curvature. With these extracted data, we used the stratified five-fold cross-validation. Also, we used eight machine learning techniques aimed at regression, and the result obtained when compared to the metric Adjusted R2 was the technique called Random Forest Regressor to obtain Adjusted R2 0.687 ({\±}0.09) and MAE of 3.099 ({\±}1.52) kilograms. By performing the ANOVA test to check if it is statistically relevant using the Adjusted R2 measure, we got a p-value of 0.00000807 (8.07e{-}06). The contribution of the work is sheep weight prediction in a non-invasive way using images. Therefore, the results achieved make it possible to measure the animal's weight with an MAE of 3.099 kg.},
+  keywords={Weight prediction; Mass estimation; Top-view body area; Body size measurements; Image processing}
 }
 ```
 
 ### Links Oficiais
 
+- **ScienceDirect (Editora)**: [Artigo Oficial](https://www.sciencedirect.com/science/article/pii/S2666827021000384)
 - **ResearchGate**: [Publicação Completa](https://www.researchgate.net/publication/352541670_Weighing_live_sheep_using_computer_vision_techniques_and_regression_machine_learning)
-- **PDF Download**: [Artigo Completo](https://www.researchgate.net/profile/Diego-Santana-4/publication/352541670_Weighing_live_sheep_using_computer_vision_techniques_and_regression_machine_learning/links/60d2a2f745851566d583a6ba/Weighing-live-sheep-using-computer-vision-techniques-and-regression-machine-learning.pdf)
+- **PDF Download**: [Artigo Completo em PDF](https://www.researchgate.net/profile/Diego-Santana-4/publication/352541670_Weighing_live_sheep_using_computer_vision_techniques_and_regression_machine_learning/links/60d2a2f745851566d583a6ba/Weighing-live-sheep-using-computer-vision-techniques-and-regression-machine-learning.pdf)
+- **DOI**: [10.1016/j.mlwa.2021.100076](https://doi.org/10.1016/j.mlwa.2021.100076)
 
 ---
 
 ## 🔬 Contribuições Científicas
 
-1. **Pipeline completo** de visão computacional para pecuária de precisão
-2. **Comparação abrangente** de 8 algoritmos de regressão
-3. **Dataset público** de imagens e características de ovelhas
-4. **Método não invasivo** com alta precisão (R² > 0.99)
-5. **Aplicabilidade prática** para fazendas inteligentes
+1. **Método não invasivo** para pesagem de ovelhas com MAE de 3.099 kg
+2. **Comparação abrangente** de 8 algoritmos de regressão com validação estatística (ANOVA)
+3. **Dataset público** de 537 instâncias com 22 atributos extraídos de imagens
+4. **Pipeline completo** de visão computacional aplicado à pecuária de precisão
+5. **Resultado estatisticamente significativo**: p-value = 8.07×10⁻⁶
 
 ---
 
@@ -236,6 +267,19 @@ Este projeto é parte de pesquisa acadêmica. Para uso comercial ou reprodução
 
 ## 👥 Autores
 
+ - **Diego André Sant'Ana**
+- **Marcio Carneiro Brito Pache**
+- **José Martins**
+- **Wellington Pereira Soares**
+- **Sebastião Lucas Neves de Melo**
+- **Vanir Garcia**
+- **Vanessa Aparecida de Moares Weber**
+- **Natália da Silva Heimbach**
+- **Rodrigo Gonçalves Mateus**
+- **Hemerson Pistori**
+
+**Publicado em**: *Machine Learning with Applications*, Volume 5, 2021, Elsevier.
+=======
 - **Diego Sant'Ana** e colaboradores
 - Publicado em revista científica especializada
 
@@ -251,6 +295,6 @@ Aos pesquisadores e instituições envolvidas no desenvolvimento deste trabalho 
 
 **Se este projeto foi útil para sua pesquisa, considere citar o artigo original!**
 
-[📄 Ler Artigo](https://www.researchgate.net/publication/352541670_Weighing_live_sheep_using_computer_vision_techniques_and_regression_machine_learning) • [📥 Download PDF](https://www.researchgate.net/profile/Diego-Santana-4/publication/352541670_Weighing_live_sheep_using_computer_vision_techniques_and_regression_machine_learning/links/60d2a2f745851566d583a6ba/Weighing-live-sheep-using-computer-vision-techniques-and-regression-machine-learning.pdf)
+[📄 Ler Artigo (ScienceDirect)](https://www.sciencedirect.com/science/article/pii/S2666827021000384) • [📥 Download PDF](https://www.researchgate.net/profile/Diego-Santana-4/publication/352541670_Weighing_live_sheep_using_computer_vision_techniques_and_regression_machine_learning/links/60d2a2f745851566d583a6ba/Weighing-live-sheep-using-computer-vision-techniques-and-regression-machine-learning.pdf) • [🔗 DOI](https://doi.org/10.1016/j.mlwa.2021.100076)
 
 </div>
