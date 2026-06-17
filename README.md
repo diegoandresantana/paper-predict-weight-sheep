@@ -236,7 +236,7 @@ Este projeto é parte de pesquisa acadêmica. Para uso comercial ou reprodução
 
 ## 👥 Autores
 
-- **Diego Santana** e colaboradores
+- **Diego Sant'Ana** e colaboradores
 - Publicado em revista científica especializada
 
 ---
